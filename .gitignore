@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+dist/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Data files (large)
+*.db
+*.xlsx
+*.xls
+*.txt
+!stop_words.txt
+!0.1*.txt
+!README*.txt
+!LICENSE
+!CONTRIBUTING.md
+!CHANGELOG.md
+
+# Corpora (large)
+القران الكريم/
+العهد القديم/
+العهد الجديد/
+كشكول/
+
+# Output files
+التركيبات_المستخرجة.xlsx
+
+# Logs
+*.log
+
