@@ -2,7 +2,7 @@
 
 <div dir="rtl">
 
-## [0.1] - 2024
+## [0.1] - 2025
 
 ### المضافة
 - استخراج كلمات من الأوزان الصرفية
@@ -17,7 +17,7 @@
 
 <div dir="ltr">
 
-## [0.1] - 2024
+## [0.1] - 2025
 
 ### Added
 - Extract words from morphological patterns
